@@ -2404,11 +2404,11 @@ Default config:
   {
     editorInfo = {
       name = "Neovim",
-      version = "0.12.0-dev+g903335a6d5"
+      version = "0.12.0-dev+gd6bee7e407"
     },
     editorPluginInfo = {
       name = "Neovim",
-      version = "0.12.0-dev+g903335a6d5"
+      version = "0.12.0-dev+gd6bee7e407"
     }
   }
   ```
@@ -4844,20 +4844,20 @@ Default config:
   {
     editorInfo = {
       name = "Neovim",
-      version = "0.12.0-dev+g903335a6d5"
+      version = "0.12.0-dev+gd6bee7e407"
     },
     editorPluginInfo = {
       name = "Neovim LSP",
-      version = "0.12.0-dev+g903335a6d5"
+      version = "0.12.0-dev+gd6bee7e407"
     },
     extension = {
       name = "Neovim LSP Client",
-      version = "0.12.0-dev+g903335a6d5"
+      version = "0.12.0-dev+gd6bee7e407"
     },
     ide = {
       name = "Neovim",
       vendor = "Neovim",
-      version = "0.12.0-dev+g903335a6d5"
+      version = "0.12.0-dev+gd6bee7e407"
     }
   }
   ```
